@@ -892,3 +892,9 @@ This should make talking about scenarios easier.
 - What I did: I recorded the final 20 demonstrations today.
 - What I learned: once again, there wasn't much to learn today. Tomorrow should be more interesting if I have time to evaluate the new GR00T checkpoint after fine-tuning.
 - What's next: I'll merge this new dataset of 100 with the previous one and start fine-tuning GR00T on the 200 examples tomorrow.
+
+### 2026-11-28
+
+- What I did: I merged my new dataset of 100 examples with the previous one and fine-tuned GR00T on this merged dataset of 200 examples today.
+- What I learned: I did some quick tests of the new model, and it seems promising. It's not perfect, but it's noticably better at some situations which the previous model struggled with, like rotated vials or vials towards the right of the mat. I'm fairly confident this model will achieve a success rate greater than 43.89% across the 9 evaluation scenarios, which was what the previous model achieved.  
+- What's next: I'll start repeating the same 9 scenarios I tested the previous model on with this new model to see how much better it performs, if at all.
