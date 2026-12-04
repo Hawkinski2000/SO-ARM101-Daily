@@ -922,3 +922,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the previous model on scenario B again today, but this time making sure the correct camera port numbers were assigned.
 - What I learned: The model succeeded at 11 of the 20 trials, which equates to a 55% success rate. This is a significant improvement over the 6 successful trials (30% success rate) achieved the last time I evaluated the model on scenario B. It also seemed to fail in a slightly different way than I described the last time, typically dropping the vial while for some reason trying to insert it in the already-occupied top left slot, where the last time it would drop it while trying to insert it in the free top right slot, or somewhere between the top right and bottom right. It's hard to say if this improvement is actually due to the camera ports being previously swapped and now in the correct configuration, but the behavior did seem a bit different.  
 - What's next: I'll test the previous model on scenario C again tomorrow.
+
+### 2026-12-03
+
+- What I did: I tested the previous model on scenario C again today.
+- What I learned: The model succeeded at 8 of the 20 trials, so it achieved a 40% success rate. This is a massive improvement over the 0% success rate it achieved the last time I tested it on this scenario. I'm thinking this previous low success rate was almost certainly due to the camera port numbers being swapped, and that's why testing on the scenario again with the correct port numbers led to such a significant improvement.
+- What's next: I'll test the previous model on scenario F again tomorrow.
