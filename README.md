@@ -934,3 +934,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the previous model on scenario F again today.
 - What I learned: The model succeeded at 9 of the 20 trials, so it achieved a 45% success rate. This is actually slightly worse performance than it achieved previously on this scenario, which was 13 successful trials, or a 65% success rate. This does seem like a plausible success rate to achieve though, and the decrease in performance could just be due to random chance or slight variations in the workspace setup. I think it's entirely possible that the camera port numbers weren't swapped when testing it previously, and the consistently lower performance is just an expected result of testing the model on rotated vials, which it wasn't trained on specifically.
 - What's next: I'll test the previous model on scenario G again tomorrow, and possibly H as well if I have time.
+
+### 2026-12-05
+
+- What I did: I tested the previous model on scenarios G and H again today.
+- What I learned: The model achieved a success rate of 0% on scenario G, and 15% (3/20) on scenario H. The last time I tested this model on these scenarios, it achieved a success rate of 0% on both. I think the slight improvement on scenario H in this case is likely just due to random chance or slight variations in how the scenario was set up. I'm thinking it's entirely possible the camera port numbers were actually correct the last time I tested the model on these scenarios.
+- What's next: I'll test the previous model on scenario I again tomorrow, and then I'll probably test the new model on scenario A again as well.
