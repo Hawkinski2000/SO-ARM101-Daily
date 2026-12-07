@@ -940,3 +940,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the previous model on scenarios G and H again today.
 - What I learned: The model achieved a success rate of 0% on scenario G, and 15% (3/20) on scenario H. The last time I tested this model on these scenarios, it achieved a success rate of 0% on both. I think the slight improvement on scenario H in this case is likely just due to random chance or slight variations in how the scenario was set up. I'm thinking it's entirely possible the camera port numbers were actually correct the last time I tested the model on these scenarios.
 - What's next: I'll test the previous model on scenario I again tomorrow, and then I'll probably test the new model on scenario A again as well.
+
+### 2026-12-06
+
+- What I did: I just tested the previous model on scenario I again today because I was short on time.
+- What I learned: The model achieved a 0% success rate on this scenario, which is the same performance it achieved the last time. For every trial, the arm just seemed to freeze up and wander off, similar to the behavior I saw previously on 2026-11-17. I think it's possible the camera port numbers were not swapped the last time I tested the model on this scenario, and the poor performance may be due to a lack of training on examples with vials rotated to this degree.
+- What's next: I'll test the new model on scenario A again tomorrow.
