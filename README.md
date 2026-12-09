@@ -951,4 +951,10 @@ This should make talking about scenarios easier.
 
 - What I did: I tested the new model on scenario A again today.
 - What I learned: The model achieved a 90% success rate today (18/20), which is the slightly better than the score of 80% it achieved the last time I tested this model on scenario A on 2026-11-29. I'm thinking the model was already performing well enough that the camera port numbers were previously not swapped. The slight decrease in performance compared to the previous model which achieved a 100% success rate on this scenario is likely just due to small variations in the  workspace setup.
-- What's next: I'll test the new model on scenario B again tomorrow. I'm fairly confident that the camera port numbers were swapped when I tested the new model on scenario B previously, which explains why it only achieved a 55% success rate. I think with the correct configuration it should do significantly better.
+- What's next: I'll test the new model on scenario B again tomorrow. I'm fairly confident that the camera port numbers were swapped when I tested the new model on scenario B previously, which explains why it only achieved a 30% success rate. I think with the correct configuration it should do significantly better.
+
+### 2026-12-08
+
+- What I did: I tested the new model on scenario B again today.
+- What I learned: The model achieved an 85% success rate today (17/20). This is significantly better than the 30% success rate achieved the last time I tested the model on this scenario, which I think suggests that, as suspected, the camera port numbers were likely swapped the last time. This is also a significant improvment over the 30% success rate also achieved by the previous model on this scenario, which suggests that this new model seems very promising, and may achieve better performance overall.
+- What's next: I'll test the new model on scenario D again tomorrow.
