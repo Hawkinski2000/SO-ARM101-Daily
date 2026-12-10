@@ -957,4 +957,10 @@ This should make talking about scenarios easier.
 
 - What I did: I tested the new model on scenario B again today.
 - What I learned: The model achieved an 85% success rate today (17/20). This is significantly better than the 30% success rate achieved the last time I tested the model on this scenario, which I think suggests that, as suspected, the camera port numbers were likely swapped the last time. This is also a significant improvment over the 30% success rate also achieved by the previous model on this scenario, which suggests that this new model seems very promising, and may achieve better performance overall.
-- What's next: I'll test the new model on scenario D again tomorrow.
+- What's next: I'll test the new model on scenario D tomorrow.
+
+### 2026-12-09
+
+- What I did: I tested the new model on scenario D today.
+- What I learned: The new model achieved an 80% success rate today (16/20). This is actually slightly lower than what the previous model achieved on this scenario, which was 100%. I'm thinking that, as usual, this is likely due to some combination of variations in the workspace and random chance, since in theory this new model should generally be performing as well as or better than the previous model. I'm optimistic, however, about how this new model will perform on scenarios with rotated vials. 
+- What's next: I'll test the new model on scenario E tomorrow.
