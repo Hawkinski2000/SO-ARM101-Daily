@@ -964,3 +964,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the new model on scenario D today.
 - What I learned: The new model achieved an 80% success rate today (16/20). This is actually slightly lower than what the previous model achieved on this scenario, which was 100%. I'm thinking that, as usual, this is likely due to some combination of variations in the workspace and random chance, since in theory this new model should generally be performing as well as or better than the previous model. I'm optimistic, however, about how this new model will perform on scenarios with rotated vials. 
 - What's next: I'll test the new model on scenario E tomorrow.
+
+### 2026-12-10
+
+- What I did: I tested the new model on scenario E today.
+- What I learned: The new model achieved a 60% success rate today (12/20). This is significantly lower than the 20% success rate achieved from the previous model, which is very counterintuitive considering the new model trained on twice as much data, which included everything the previous model trained on. This is such a drastic decrease in performance I'm thinking maybe it's not entirely due to random variations in the workspace. Perhaps there's some reason why training on additional data would alter the model's behavior. It could be that examples using the randomly generated workspace configurations and their extreme conditions (e.g., significant vial rotations, vials near the edge of the mat, etc.) could have "diluted" the data from the original dataset of 100, meaning the model does slightly worse at the more "traditional" vial-to-rack scenarios. Again, I'm curious how this new model will perform on scenarios with rotated vials.
+- What's next: I'll test the new model on scenario H tomorrow.
