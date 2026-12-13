@@ -976,3 +976,9 @@ This should make talking about scenarios easier.
 - What I did: I just tested the new model on the first 10 trials of scenario F today since I was short on time.
 - What I learned: The new model achieved a 30% success rate today on the first 10 trials of this scenario (3/10). While I still need to finish evaluating on the remaining 10 trials, this seems like yet another scenario for which the new model performs significantly worse than the previous, which achieved a 65% success rate on this scenario.
 - What's next: I'll finish testing the new model on the remaining 10 trials of scenario F tomorrow.
+
+### 2026-12-12
+
+- What I did: I tested the new model on the final 10 trials of scenario F today.
+- What I learned: The new model achieved a 0% success rate on the remaining 10 trials of scenario F, for an overall success rate of 15% (3/20). This is significantly worse performance than the 65% success rate the previous model achieved. I'm becoming increasingly convinced that this is a fundamental limitation of the model itself, rather than just due to small variations in the workspace setup.
+- What's next: I'll test the model on scenario G tomorrow.
