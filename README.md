@@ -956,7 +956,7 @@ This should make talking about scenarios easier.
 ### 2026-12-08
 
 - What I did: I tested the new model on scenario B again today.
-- What I learned: The model achieved an 85% success rate today (17/20). This is significantly better than the 30% success rate achieved the last time I tested the model on this scenario, which I think suggests that, as suspected, the camera port numbers were likely swapped the last time. This is also a significant improvment over the 30% success rate also achieved by the previous model on this scenario, which suggests that this new model seems very promising, and may achieve better performance overall.
+- What I learned: The model achieved an 85% success rate today (17/20). This is significantly better than the 30% success rate achieved the last time I tested the model on this scenario, which I think suggests that, as suspected, the camera port numbers were likely swapped the last time. This is also a significant improvment over the 55% success rate achieved by the previous model on this scenario, which suggests that this new model seems very promising, and may achieve better performance overall.
 - What's next: I'll test the new model on scenario D tomorrow.
 
 ### 2026-12-09
@@ -968,17 +968,23 @@ This should make talking about scenarios easier.
 ### 2026-12-10
 
 - What I did: I tested the new model on scenario E today.
-- What I learned: The new model achieved a 60% success rate today (12/20). This is significantly lower than the 20% success rate achieved from the previous model, which is very counterintuitive considering the new model trained on twice as much data, which included everything the previous model trained on. This is such a drastic decrease in performance I'm thinking maybe it's not entirely due to random variations in the workspace. Perhaps there's some reason why training on additional data would alter the model's behavior. It could be that examples using the randomly generated workspace configurations and their extreme conditions (e.g., significant vial rotations, vials near the edge of the mat, etc.) could have "diluted" the data from the original dataset of 100, meaning the model does slightly worse at the more "traditional" vial-to-rack scenarios. Again, I'm curious how this new model will perform on scenarios with rotated vials.
+- What I learned: The new model achieved a 60% success rate today (12/20). This is significantly lower than the 100% success rate achieved from the previous model, which is very counterintuitive considering the new model trained on twice as much data, which included everything the previous model trained on. This is such a drastic decrease in performance I'm thinking maybe it's not entirely due to random variations in the workspace. Perhaps there's some reason why training on additional data would alter the model's behavior. It could be that examples using the randomly generated workspace configurations and their extreme conditions (e.g., significant vial rotations, vials near the edge of the mat, etc.) could have "diluted" the data from the original dataset of 100, meaning the model does slightly worse at the more "traditional" vial-to-rack scenarios. Again, I'm curious how this new model will perform on scenarios with rotated vials.
 - What's next: I'll test the new model on scenario F tomorrow.
 
 ### 2026-12-11
 
 - What I did: I just tested the new model on the first 10 trials of scenario F today since I was short on time.
-- What I learned: The new model achieved a 30% success rate today on the first 10 trials of this scenario (3/10). While I still need to finish evaluating on the remaining 10 trials, this seems like yet another scenario for which the new model performs significantly worse than the previous, which achieved a 65% success rate on this scenario.
+- What I learned: The new model achieved a 30% success rate today on the first 10 trials of this scenario (3/10). While I still need to finish evaluating on the remaining 10 trials, this seems like yet another scenario for which the new model performs significantly worse than the previous, which achieved a 45% success rate on this scenario.
 - What's next: I'll finish testing the new model on the remaining 10 trials of scenario F tomorrow.
 
 ### 2026-12-12
 
 - What I did: I tested the new model on the final 10 trials of scenario F today.
-- What I learned: The new model achieved a 0% success rate on the remaining 10 trials of scenario F, for an overall success rate of 15% (3/20). This is significantly worse performance than the 65% success rate the previous model achieved. I'm becoming increasingly convinced that this is a fundamental limitation of the model itself, rather than just due to small variations in the workspace setup.
+- What I learned: The new model achieved a 0% success rate on the remaining 10 trials of scenario F, for an overall success rate of 15% (3/20). This is significantly worse performance than the 45% success rate the previous model achieved. I'm becoming increasingly convinced that this is a fundamental limitation of the model itself, rather than just due to small variations in the workspace setup.
 - What's next: I'll test the model on scenario G tomorrow.
+
+### 2026-12-13
+
+- What I did: I tested the new model on scenario G today.
+- What I learned: The new model achieved a 0% success rate on scenario G, which is the the same performance that the previous model achieved. The arm would consistently wander off to the right and then often would try grabbing the edge of the workspace floor, presumably confusing it for a vial. I'm not sure why simply rotating the vial on the mat leads to such a massive decrease in performance, even after intentionally collecting and training on examples that include rotated vials. What's especially strange is the arm did not even attempt to grab the vial today even though it's visible in both of the cameras. I'm wondering if the vial is placed too close to the rack in this scenario and if that could somehow cause some confusion, however I can't imagine why the model would seem to completely fail to recognize the vial because of this.
+- What's next: I'll test the model on scenario H tomorrow.
