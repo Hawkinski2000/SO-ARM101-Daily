@@ -988,3 +988,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the new model on scenario G today.
 - What I learned: The new model achieved a 0% success rate on scenario G, which is the the same performance that the previous model achieved. The arm would consistently wander off to the right and then often would try grabbing the edge of the workspace floor, presumably confusing it for a vial. I'm not sure why simply rotating the vial on the mat leads to such a massive decrease in performance, even after intentionally collecting and training on examples that include rotated vials. What's especially strange is the arm did not even attempt to grab the vial today even though it's visible in both of the cameras. I'm wondering if the vial is placed too close to the rack in this scenario and if that could somehow cause some confusion, however I can't imagine why the model would seem to completely fail to recognize the vial because of this.
 - What's next: I'll test the model on scenario H tomorrow.
+
+### 2026-12-14
+
+- What I did: I tested the new model on scenario H today.
+- What I learned: The model achieved a 70% success rate on scenario H (14/20). This is a drastic improvement over the 15% success rate achieved by the previous model. Despite the somewhat underwhelming results from this new model recently, I think an improvement this significant is evidence that the new model does in fact perform better than the previous, at least on certain scenarios. I'm curious how the average success rate across all trials will compare with that of the previous model.
+- What's next: I'll test the new model on scenario I tomorrow.
