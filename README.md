@@ -994,3 +994,9 @@ This should make talking about scenarios easier.
 - What I did: I tested the new model on scenario H today.
 - What I learned: The model achieved a 70% success rate on scenario H (14/20). This is a drastic improvement over the 15% success rate achieved by the previous model. Despite the somewhat underwhelming results from this new model recently, I think an improvement this significant is evidence that the new model does in fact perform better than the previous, at least on certain scenarios. I'm curious how the average success rate across all trials will compare with that of the previous model.
 - What's next: I'll test the new model on scenario I tomorrow.
+
+### 2026-12-15
+
+- What I did: I tested the new model on scenario I today.
+- What I learned: The model achieved a 0% success rate on scenario I. This is the same performance achieved by the previous model. It seems 90 degree rotations are especially tricky, even when fine-tuning specifically on many examples of them. The pattern I keep noticing that I find so strange is the model simply wandering off during these scenarios, without making any sort of attempt to grab the vial. Perhaps the issue is that the vial is partially obstructed by the rack when viewed from the external camera, and the model has somehow learned to rely heavily on that camera. An obstructed vial might therefore cause the model to seemingly get confused and wander off. 
+- What's next: I'll compare the overall performance of the previous and new models across the 9 scenarios tomorrow.
