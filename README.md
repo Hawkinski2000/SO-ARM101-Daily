@@ -1000,3 +1000,44 @@ This should make talking about scenarios easier.
 - What I did: I tested the new model on scenario I today.
 - What I learned: The model achieved a 0% success rate on scenario I. This is the same performance achieved by the previous model. It seems 90 degree rotations are especially tricky, even when fine-tuning specifically on many examples of them. The pattern I keep noticing that I find so strange is the model simply wandering off during these scenarios, without making any sort of attempt to grab the vial. Perhaps the issue is that the vial is partially obstructed by the rack when viewed from the external camera, and the model has somehow learned to rely heavily on that camera. An obstructed vial might therefore cause the model to seemingly get confused and wander off. 
 - What's next: I'll compare the overall performance of the previous and new models across the 9 scenarios tomorrow.
+
+### 2026-12-16
+
+- What I did: I used the script that I added on 2026-11-19 to read the evaluation results CSV files from testing the previous (again, with corrected camera port numbers) and new GR00T checkpoints on the 9 scenarios and output summaries of the performance, which I converted to the following markdown tables:
+
+  Previous model (finished fine-tuning on 2026-10-30):
+  | scenario_id | total_trials | successful_trials | failed_trials | success_rate_pct | avg_duration_s | avg_success_duration_s |
+  |-------------|--------------|-------------------|---------------|------------------|----------------|------------------------|
+  | A           | 20           | 20                | 0             | 100.0            | 10.55          | 10.55                  |
+  | B           | 20           | 11                | 9             | 55.0             | 24.32          | 19.66                  |
+  | C           | 20           | 8                 | 12            | 40.0             | 23.58          | 13.9                   |
+  | D           | 20           | 20                | 0             | 100.0            | 11.95          | 11.95                  |
+  | E           | 20           | 20                | 0             | 100.0            | 10.97          | 10.97                  |
+  | F           | 20           | 9                 | 11            | 45.0             | 22.92          | 14.21                  |
+  | G           | 20           | 0                 | 20            | 0.0              | 30.03          |                        |
+  | H           | 20           | 3                 | 17            | 15.0             | 26.23          | 10.75                  |
+  | I           | 20           | 0                 | 20            | 0.0              | 30.04          |                        |
+
+  | total_scenarios | total_trials | successful_trials | failed_trials | success_rate_pct | avg_duration_s | avg_success_duration_s |
+  |-----------------|--------------|-------------------|---------------|------------------|----------------|------------------------|
+  | 9               | 180          | 91                | 89            | 50.56            | 21.18          | 12.71                  |
+
+
+  New model (finished fine-tuning on 2026-11-28):
+  | scenario_id | total_trials | successful_trials | failed_trials | success_rate_pct | avg_duration_s | avg_success_duration_s |
+  |-------------|--------------|-------------------|---------------|------------------|----------------|------------------------|
+  | A           | 20           | 18                | 2             | 90.0             | 14.27          | 12.51                  |
+  | B           | 20           | 17                | 3             | 85.0             | 19.69          | 17.87                  |
+  | C           | 20           | 20                | 0             | 100.0            | 12.69          | 12.69                  |
+  | D           | 20           | 16                | 4             | 80.0             | 16.7           | 13.37                  |
+  | E           | 20           | 12                | 8             | 60.0             | 19.27          | 12.1                   |
+  | F           | 20           | 3                 | 17            | 15.0             | 28.32          | 18.63                  |
+  | G           | 20           | 0                 | 20            | 0.0              | 30.04          |                        |
+  | H           | 20           | 14                | 6             | 70.0             | 16.22          | 10.31                  |
+  | I           | 20           | 0                 | 20            | 0.0              | 30.03          |                        |
+
+  | total_scenarios | total_trials | successful_trials | failed_trials | success_rate_pct | avg_duration_s | avg_success_duration_s |
+  |-----------------|--------------|-------------------|---------------|------------------|----------------|------------------------|
+  | 9               | 180          | 100               | 80            | 55.56            | 20.8           | 13.42                  |
+- What I learned: The previous model actually achieved a slightly higher success rate of 50.56% in the most recent tests, where in the original tests on the 9 scenarios it achieved 43.89%. This improvement is expected, since the camera port numbers were likely swapped for some of the previous scenarios. The new model achieved a 55.56% success rate. This is only a 5% improvement over the success rate of the previous model, despite training on twice as many examples (200 vs. 100). Admittedly this is a bit underwhelming. While it is an improvement, I would say this approach of collecting additional "supplemental" examples of edge cases doesn't scale very well. I'm wondering if these supplemental examples were actually a bit too diverse since they included variations in rotations, horizontal positions, and vertical positions of the vials on the mat, as well as varied positions of vials already in the rack. While I did collect 100 additional examples, perhaps only a small portion of these actually resembled the evaluation scenarios, and therefore the new model achieved only a 5% improvement on those scenarios.
+- What's next: I'll decide the next steps for this project tomorrow.
