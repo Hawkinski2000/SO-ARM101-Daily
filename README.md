@@ -1047,3 +1047,20 @@ This should make talking about scenarios easier.
 - What I did: I looked into the newer GR00T N1.7 model and the even newer GR00T 2 model, for which the code and weights should apparently be released any day now.
 - What I learned: I believe the GR00T N1.7 and especially new GR00T 2 models may achieve meaningfully higher success rates than the GR00T N1.6 model has been achieving on this task. NVIDIA claims some pretty impressive results for the new GR00T 2 model specifically, which significantly outperformed even GR00T N1.7 on some tasks. I have been considering rebuilding some parts of this repository to streamline some things, as well as the training code I've been running on the Brev instance. I'd like to experiment with benchmarking different GPUs and perhaps even distributed training to determine which approach is the fastest, and also which is the most cost-effective.  
 - What's next: Since the GR00T 2 model isn't available yet, for now I think I might just investigate the code in this repository more thoroughly to determine which parts are likely salvagable for adapting to a newer GR00T model.
+
+### 2026-12-18
+
+- What I did: I started looking through every file in the "Sim-to-Real-SO-101-Workshop" repository to understand what parts are actually relevant to adapting the code for GR00T N1.7 or even GR00T 2.
+- What I learned: A surprisingly small amount of the repository is likely actually relevant. So far it seems like the files and directories that may actually be relevant or useful and that I need to continue reading through are:
+  - `Sim-to-Real-SO-101-Workshop-main/docker/real/Dockerfile.blackwell`
+  - `Sim-to-Real-SO-101-Workshop-main/docker/real/scripts/so101_control.py`
+  - `Sim-to-Real-SO-101-Workshop-main/docker/real/scripts/so101_manual_control.py`
+  - `Sim-to-Real-SO-101-Workshop-main/docker/real/scripts/so101_eval.py`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/assets/so101.py`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/gr00t_client`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/mdp`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/scripts`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/tasks`
+  - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/utils`
+I'm sure a significant portion of these files and/or directories can for the most part be ignored if my goal is to simply fine-tune GR00T and evaluate it on the arm.
+- What's next: I'll continue reading through these files and try to make sense of how they all fit together.
