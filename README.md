@@ -1052,6 +1052,7 @@ This should make talking about scenarios easier.
 
 - What I did: I started looking through every file in the "Sim-to-Real-SO-101-Workshop" repository to understand what parts are actually relevant to adapting the code for GR00T N1.7 or even GR00T 2.
 - What I learned: A surprisingly small amount of the repository is likely actually relevant. So far it seems like the files and directories that may actually be relevant or useful and that I need to continue reading through are:
+
   - `Sim-to-Real-SO-101-Workshop-main/docker/real/Dockerfile.blackwell`
   - `Sim-to-Real-SO-101-Workshop-main/docker/real/scripts/so101_control.py`
   - `Sim-to-Real-SO-101-Workshop-main/docker/real/scripts/so101_manual_control.py`
@@ -1062,5 +1063,12 @@ This should make talking about scenarios easier.
   - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/scripts`
   - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/tasks`
   - `Sim-to-Real-SO-101-Workshop-main/source/sim_to_real_so101/utils`
-I'm sure a significant portion of these files and/or directories can for the most part be ignored if my goal is to simply fine-tune GR00T and evaluate it on the arm.
+
+  I'm sure a significant portion of these files and/or directories can for the most part be ignored if my goal is to simply fine-tune GR00T and evaluate it on the arm.
 - What's next: I'll continue reading through these files and try to make sense of how they all fit together.
+
+### 2026-12-19
+
+- What I did: I continued looking through the remaining files and directories in the "Sim-to-Real-SO-101-Workshop" repository.
+- What I learned: I would say I made some progress at narrowing down which files are likely relevant to my goal, but at the same time I'm starting to realize the complexity of the codebase, and that I'm not going to make sense of it just by trying to hold it all in my memory. I may need to start taking notes and possibly even create some basic diagrams or graphs to help visualize things better. My goal for now is to understand how exactly the `so101_eval.py` script works, as well as how it interacts with the `run_gr00t_server.py` script used to serve the model during evaluation.
+- What's next: I'll probably start taking some notes on all of the different relevant files and how they relate to eachother tomorrow.
