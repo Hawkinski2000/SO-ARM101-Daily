@@ -1072,3 +1072,9 @@ This should make talking about scenarios easier.
 - What I did: I continued looking through the remaining files and directories in the "Sim-to-Real-SO-101-Workshop" repository.
 - What I learned: I would say I made some progress at narrowing down which files are likely relevant to my goal, but at the same time I'm starting to realize the complexity of the codebase, and that I'm not going to make sense of it just by trying to hold it all in my memory. I may need to start taking notes and possibly even create some basic diagrams or graphs to help visualize things better. My goal for now is to understand how exactly the `so101_eval.py` script works, as well as how it interacts with the `run_gr00t_server.py` script used to serve the model during evaluation.
 - What's next: I'll probably start taking some notes on all of the different relevant files and how they relate to eachother tomorrow.
+
+### 2026-12-20
+
+- What I did: I continued reading through the `so101_eval.py` script to understand how it works.
+- What I learned: The important parts of the `so101_eval.py` script actually seem relatively simple. If I understand correctly, the entire evaluation loop for the most part only requires calls to `get_observation()`, `get_action()`, and `send_action()`. Much of the remaining code appears to be for logging for plotting. I'm starting to think adapting this for a newer GR00T model shouldn't be that difficult since this loop essentially only cares about sending observations to a server and somehow receiving some action chunks. I'm not sure how compatible the action chunks produced by a newer GR00T model will be, though.
+- What's next: I'll see if I can determine how compatible the GR00T N1.7 and/or GR00T 2 models will likely be with this existing code.
