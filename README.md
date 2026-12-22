@@ -1078,3 +1078,9 @@ This should make talking about scenarios easier.
 - What I did: I continued reading through the `so101_eval.py` script to understand how it works.
 - What I learned: The important parts of the `so101_eval.py` script actually seem relatively simple. If I understand correctly, the entire evaluation loop for the most part only requires calls to `get_observation()`, `get_action()`, and `send_action()`. Much of the remaining code appears to be for logging for plotting. I'm starting to think adapting this for a newer GR00T model shouldn't be that difficult since this loop essentially only cares about sending observations to a server and somehow receiving some action chunks. I'm not sure how compatible the action chunks produced by a newer GR00T model will be, though.
 - What's next: I'll see if I can determine how compatible the GR00T N1.7 and/or GR00T 2 models will likely be with this existing code.
+
+### 2026-12-21
+
+- What I did: I read through some parts of the current GR00T (N1.7) repository to determine if it would be compatible with the current "Sim-to-Real-SO-101-Workshop" repository code.
+- What I learned: It looks like the relevant parts of the GR00T repository are actually for the most part unchanged compared to those parts in the specific GR00T N1.6 version that this course was designed around, and should actually be entirely compatible. It seems like NVIDIA might be intentionally keeping this design consistent across GR00T versions to make upgrading simple. I wouldn't be surprised if the new GR00T 2 version will use a similar approach despite being a newer architecture.
+- What's next: I may start to scaffold a new, somewhat simplified version of this repository using only the relevant files.
