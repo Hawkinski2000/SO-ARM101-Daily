@@ -1084,3 +1084,9 @@ This should make talking about scenarios easier.
 - What I did: I read through some parts of the current GR00T (N1.7) repository to determine if it would be compatible with the current "Sim-to-Real-SO-101-Workshop" repository code.
 - What I learned: It looks like the relevant parts of the GR00T repository are actually for the most part unchanged compared to those parts in the specific GR00T N1.6 version that this course was designed around, and should actually be entirely compatible. It seems like NVIDIA might be intentionally keeping this design consistent across GR00T versions to make upgrading simple. I wouldn't be surprised if the new GR00T 2 version will use a similar approach despite being a newer architecture.
 - What's next: I may start to scaffold a new, somewhat simplified version of this repository using only the relevant files.
+
+### 2026-12-22
+
+- What I did: I made a copy of the files from the "Sim-to-Real-SO-101-Workshop" repository, removed any redundant files, and modified `Dockerfile.blackwell` to just use the current GR00T (N1.7) repository instead of pinning a specific GR00T N1.6 version.
+- What I learned: I realized I've accumulated a lot of random unnecessary test scripts, outputs, etc. Stripping everythng down to the minimum required files leaves something much more manageable.
+- What's next: I'll probably try building the `Dockerfile.blackwell` image tomorrow to see if everything actually runs properly, I might test if GR00T N1.7 (no fine-tuning of course) even runs. 
