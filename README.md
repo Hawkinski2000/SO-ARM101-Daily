@@ -1090,3 +1090,9 @@ This should make talking about scenarios easier.
 - What I did: I made a copy of the files from the "Sim-to-Real-SO-101-Workshop" repository, removed any redundant files, and modified `Dockerfile.blackwell` to just use the current GR00T (N1.7) repository instead of pinning a specific GR00T N1.6 version.
 - What I learned: I realized I've accumulated a lot of random unnecessary test scripts, outputs, etc. Stripping everythng down to the minimum required files leaves something much more manageable.
 - What's next: I'll probably try building the `Dockerfile.blackwell` image tomorrow to see if everything actually runs properly, I might test if GR00T N1.7 (no fine-tuning of course) even runs. 
+
+### 2026-12-23
+
+- What I did: I tried resolving some issues with `Dockerfile.blackwell`.
+- What I learned: GR00T N1.7 uses slightly different versions of some dependencies, and there will likely have to be some other changes to the build process instead of just modifying `Dockerfile.blackwell`.
+- What's next: I'll try to get the `Dockerfile.blackwell` file adapted for GR00T N1.7 tomorrow and build the image. 
