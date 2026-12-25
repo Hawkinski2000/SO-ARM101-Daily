@@ -1096,3 +1096,9 @@ This should make talking about scenarios easier.
 - What I did: I tried resolving some issues with `Dockerfile.blackwell`.
 - What I learned: GR00T N1.7 uses slightly different versions of some dependencies, and there will likely have to be some other changes to the build process instead of just modifying `Dockerfile.blackwell`.
 - What's next: I'll try to get the `Dockerfile.blackwell` file adapted for GR00T N1.7 tomorrow and build the image. 
+
+### 2026-12-24
+
+- What I did: I tried adapting the `Dockerfile.blackwell` file for GR00T N1.7 and building it.
+- What I learned: I made some progress, but I'm still encountering some issues due to mismatches between the workshop repository and current GR00T N1.7 repo.
+- What's next: I'll try to resolve these issues and finally get the `Dockerfile.blackwell` image built tomorrow.
