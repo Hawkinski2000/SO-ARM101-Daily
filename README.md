@@ -1102,3 +1102,9 @@ This should make talking about scenarios easier.
 - What I did: I tried adapting the `Dockerfile.blackwell` file for GR00T N1.7 and building it.
 - What I learned: I made some progress, but I'm still encountering some issues due to mismatches between the workshop repository and current GR00T N1.7 repo.
 - What's next: I'll try to resolve these issues and finally get the `Dockerfile.blackwell` image built tomorrow.
+
+### 2026-12-25
+
+- What I did: I was finally able to build `Dockerfile.blackwell` image today.
+- What I learned: I was missing some files required to build the image using the newer GR00T N1.7 repository.
+- What's next: I'll see if I can actually run the base GR00T N1.7 model with the arm tomorrow.
