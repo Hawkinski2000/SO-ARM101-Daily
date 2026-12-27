@@ -1108,3 +1108,9 @@ This should make talking about scenarios easier.
 - What I did: I was finally able to build `Dockerfile.blackwell` image today.
 - What I learned: I was missing some files required to build the image using the newer GR00T N1.7 repository.
 - What's next: I'll see if I can actually run the base GR00T N1.7 model with the arm tomorrow.
+
+### 2026-12-26
+
+- What I did: I downloaded the base [nvidia/GR00T-N1.7-3B](https://huggingface.co/nvidia/GR00T-N1.7-3B) model from Hugging Face and tried running the `run_gr00t_server.py` script to test serving the model.
+- What I learned: I'm having some issues related to trying to use the SO-101 as the embodiment.
+- What's next: I'll try to resolve the embodiment error and get the script running tomorrow.
