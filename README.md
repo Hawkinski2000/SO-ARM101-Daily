@@ -1114,3 +1114,9 @@ This should make talking about scenarios easier.
 - What I did: I downloaded the base [nvidia/GR00T-N1.7-3B](https://huggingface.co/nvidia/GR00T-N1.7-3B) model from Hugging Face and tried running the `run_gr00t_server.py` script to test serving the model.
 - What I learned: I'm having some issues related to trying to use the SO-101 as the embodiment.
 - What's next: I'll try to resolve the embodiment error and get the script running tomorrow.
+
+### 2026-12-27
+
+- What I did: I able to get the `run_gr00t_server.py` script running and serving the GR00T N1.7 model.
+- What I learned: I simply passed `--embodiment-tag XDOF` to the `run_gr00t_server.py` script and this at least resolved the error I was having yesterday and allowed me to run the server. I don't know yet if the SO-101 will actually be able to use this in its current state, though.
+- What's next: I'll try to run the `so101_eval.py` script tomorrow to see if it's able to actually communicate with this server.
