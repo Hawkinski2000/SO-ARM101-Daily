@@ -1126,3 +1126,9 @@ This should make talking about scenarios easier.
 - What I did: Instead of testing the `so101_eval.py` script today, I just read through [the Finetuning Models for the SO100/SO101 Robot](https://github.com/NVIDIA/Isaac-GR00T/tree/main/examples/SO100#finetuning-models-for-the-so100so101-robot) example and [`eval_so100.py`](https://github.com/NVIDIA/Isaac-GR00T/blob/main/gr00t/eval/real_robot/SO100/eval_so100.py) script in the current [Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T/tree/main) (N1.7) repository.
 - What I learned: The [Closed-Loop Evaluation](https://github.com/NVIDIA/Isaac-GR00T/tree/main/examples/SO100#closed-loop-evaluation) section of the SO100/SO101 example actually does show `--embodiment-tag NEW_EMBODIMENT` being used with the `run_gr00t_server.py` script, however the difference is a fine-tuned `checkpoint-10000` is provided, not just the base GR00T-N1.7-3B model. Passing `--embodiment-tag XDOF` isn't an actual solution then, and I'll need to actually fine-tune a model. I also learned that the `so101_eval.py` script in the workshop repository is almost identical to the current `eval_so100.py` script in the Isaac-GR00T repo. I may be able to just follow the instructions and use the existing code in the SO100/SO101 example without having to modify anything.
 - What's next: I'll look into fine-tuning GR00T N1.7 tomorrow.
+
+### 2026-12-29
+
+- What I did: I cloned the Isaac-GR00T repo separately and tried running the `finetune.sh` script from the [Finetuning the Model](https://github.com/NVIDIA/Isaac-GR00T/tree/main/examples/SO100#finetuning-the-model) section of the SO100 example on my own machine, just to test that it works.
+- What I learned: I had some issues related to the version of CUDA Toolkit. I have a feeling this will be less of an issue with an older GPU like an H100. 
+- What's next: I'll see if I can get this fine-tuning script to run on a cloud GPU instance tomorrow.
