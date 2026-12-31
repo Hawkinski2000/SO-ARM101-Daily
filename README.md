@@ -1132,3 +1132,9 @@ This should make talking about scenarios easier.
 - What I did: I cloned the Isaac-GR00T repo separately and tried running the `finetune.sh` script from the [Finetuning the Model](https://github.com/NVIDIA/Isaac-GR00T/tree/main/examples/SO100#finetuning-the-model) section of the SO100 example on my own machine, just to test that it works.
 - What I learned: I had some issues related to the version of CUDA Toolkit. I have a feeling this will be less of an issue with an older GPU like an H100. 
 - What's next: I'll see if I can get this fine-tuning script to run on a cloud GPU instance tomorrow.
+
+### 2026-12-30
+
+- What I did: I did some research to see if there are any cloud providers that have H100 GPUs that are cheaper than Brev, and did some of the initial setup of the GR00T N1.7 fine-tuning environment.
+- What I learned: There are various options that provide H100 GPUs for significantly less than Brev. However, there are tradeoffs, like the fact that most of these cheaper options rely on peer-to-peer GPU hosting from strangers rather than from actual data centers, so the security and reliability is somewhat risky. But for a quick fine-tuning run this is almost certainly sufficient. Another caveat with some of the cheapest options is they exclusively accept cryptocurrencies, which is interesting. I think I'll be going with an H100 from [Vast.ai](https://vast.ai/).
+- What's next: I'll try to start fine-tuning GR00T N1.7 on my most recent dataset tomorrow.
