@@ -1138,3 +1138,9 @@ This should make talking about scenarios easier.
 - What I did: I did some research to see if there are any cloud providers that have H100 GPUs that are cheaper than Brev, and did some of the initial setup of the GR00T N1.7 fine-tuning environment.
 - What I learned: There are various options that provide H100 GPUs for significantly less than Brev. However, there are tradeoffs, like the fact that most of these cheaper options rely on peer-to-peer GPU hosting from strangers rather than from actual data centers, so the security and reliability is somewhat risky. But for a quick fine-tuning run this is almost certainly sufficient. Another caveat with some of the cheapest options is they exclusively accept cryptocurrencies, which is interesting. I think I'll be going with an H100 from [Vast.ai](https://vast.ai/).
 - What's next: I'll try to start fine-tuning GR00T N1.7 on my most recent dataset tomorrow.
+
+### 2026-12-31
+
+- What I did: I fine-tuned GR00T N1.7 on my most recent dataset of 200 examples today. 
+- What I learned: I essentially had no issues with the H100 instance from Vast.ai despite it being significantly cheaper than what I was paying for the original Brev instance.
+- What's next: I'll try to test this new checkpoint on the arm tomorrow. I'm fairly optimistic about how GR00T N1.7 will perform compared to 1.6.
