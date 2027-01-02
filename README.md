@@ -1144,3 +1144,9 @@ This should make talking about scenarios easier.
 - What I did: I fine-tuned GR00T N1.7 on my most recent dataset of 200 examples today. 
 - What I learned: I essentially had no issues with the H100 instance from Vast.ai despite it being significantly cheaper than what I was paying for the original Brev instance.
 - What's next: I'll try to test this new checkpoint on the arm tomorrow. I'm fairly optimistic about how GR00T N1.7 will perform compared to 1.6.
+
+### 2027-01-01
+
+- What I did: I tested the new GR00T N1.7 checkpoint on the arm today.
+- What I learned: This model is surprisingly good. It's actually able to pick up horizontal vials fairly reliably, and even vials rotated further than 90 degrees, which is not something it was ever trained on.
+- What's next: I'll begin evaluating this new model on the 9 scenarios over the next few days.
